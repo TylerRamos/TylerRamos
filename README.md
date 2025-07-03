@@ -5,7 +5,7 @@
 </div>  
   
 
-## <div align="center">I'm a 19 year old self taught fullstack software & blockchain developer from Maryland.</div>  
+## <div align="center">I'm a 21 year old self taught fullstack software & blockchain developer from Maryland.</div>  
 ## 
 ## 
 
